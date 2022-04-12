@@ -19,7 +19,8 @@ vivo_vitrolang_gitbranch: "{{ _vivo_version2branch[vivo_version] }}"
 vivo_vivolang_gitbranch: "{{ _vivo_version2branch[vivo_version] }}"
 ```
 
-If you would like to diverge from one or multiple of these git repositories and/or branches, simply overwrite their values in the playbook like
+If you would like to diverge from one or multiple of these git repositories and/or branches, simply overwrite their values in the playbook,
+e.g. switch out the Vitro repo and branch with your own development like:
 
 ```yaml
     - role: vivo_community.vivo
