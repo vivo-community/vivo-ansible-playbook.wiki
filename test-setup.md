@@ -1,10 +1,9 @@
-### Testing
 Before executing the playbook on your machine, you can configure the variables and roles in the playbook
 and do a test run using the provided Vagrantfile to provision the playbook to a virtual machine or docker first.
 Below are some instructions to get a test environment on your local machine going.
 
 
-#### Prerequisites
+### Prerequisites
 * [Git](https://git-scm.com/downloads)
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
@@ -21,7 +20,7 @@ When the installation is complete (a few minutes, depending on the download spee
 * Solr : http://localhost:8983
 
 
-#### Useful Vagrant commands
+### Useful Vagrant commands
 - `vagrant up`                  -- starts vagrant environment (provisions only on the first vagrant up)
 - `vagrant ssh`                 -- connects to machine via SSH
 - `vagrant provision`           -- forces re-provisioning of the vagrant machine
