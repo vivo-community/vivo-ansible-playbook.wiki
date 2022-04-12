@@ -1,4 +1,3 @@
-### Configure git repositories for VIVO, Vitro, VIVO-languages, Vitro-languages
 The configuration of the git repositories used to clone VIVO, Vitro, VIVO-languages, Vitro-languages can be found in the [ansible-role-vivo](https://github.com/vivo-community/ansible-role-vivo) variables file `vars/main.yml`. 
 There the git repositories are set as well as the git branches based on the specified `vivo_version`:
 
